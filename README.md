@@ -39,12 +39,9 @@ SkillHUB/
     └── package.sh             rebuilds the ZIPs in dist/
 ```
 
-## Adding a skill (for me, each week)
+## Collab
 
-1. Make `skills/<skill-name>/` with `SKILL.md`, `README.md` and `examples/`.
-2. The folder name must match the `name` in SKILL.md: lowercase letters, numbers and hyphens only, and it can't contain "claude" or "anthropic". Keep the `description` under 200 characters so Claude.ai accepts it.
-3. Run `./scripts/package.sh` to build the ZIP.
-4. Add a row to the table above and link the LinkedIn post once it's up.
+Have an idea for a skill or want to build one together? DM me on [LinkedIn](https://www.linkedin.com/in/preet-talati).
 
 ## License
 
