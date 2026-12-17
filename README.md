@@ -9,6 +9,7 @@ New skills are posted on LinkedIn: [Preet Talati on LinkedIn](https://www.linked
 | Week | Skill | What it does | Post |
 |---|---|---|---|
 | 1 | [follow-up-questions](skills/follow-up-questions/) | Asks 2 to 4 quick multiple-choice questions before any task, so Claude stops guessing what you meant | [POST LINK] |
+| 2 | [spec-driven-dev](skills/spec-driven-dev/) | Writes a short spec and gets your OK before building, then checks the work against it | [POST LINK] |
 
 ## Install one skill
 
