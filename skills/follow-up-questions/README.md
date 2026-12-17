@@ -1,6 +1,6 @@
 # follow-up-questions
 
-**Week 1** · LinkedIn post: [POST LINK]
+**Week 1** · LinkedIn post: [Week 1 post](https://lnkd.in/p/g5Yc4mih)
 
 Makes Claude ask you 2 to 4 quick multiple-choice questions before it starts any task, so it stops guessing what you meant.
 
