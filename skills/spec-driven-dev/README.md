@@ -1,6 +1,6 @@
 # spec-driven-dev
 
-**Week 2** · LinkedIn post: [POST LINK]
+**Week 2** · LinkedIn post: [Week 2 post](https://lnkd.in/p/givZeDvA)
 
 Makes Claude write a short spec and get your OK before it builds anything bigger than a one-line fix, then check its work against that spec.
 
